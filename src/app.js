@@ -1,8 +1,12 @@
 import Handlebars from 'handlebars';
 import { products } from './data.js';
-import templateSource from 'bundle-text:./template.hbs';
+import templateSource from "./template.hbs"
 
 const template = Handlebars.compile(templateSource);
 const root = document.querySelector('.root');
+
+console.log(templateSource);
+
+
 
 root.innerHTML = template(products);
